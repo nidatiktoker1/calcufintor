@@ -21,7 +21,7 @@ export function getYear(): number {
 
 export function generateCityTitle(cityName: string): string {
   const year = getYear()
-  return `Cost of Living in ${cityName} ${year} | CALCUFINTOR`
+  return `Living Wage & Cost of Living in ${cityName} ${year} | CALCUFINTOR`
 }
 
 export function generateCityDescription(city: City): string {

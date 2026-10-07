@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
 import { australiaData } from '@/data/australia'
+import FAQBlock from '@/components/FAQBlock'
 
 export const metadata: Metadata = {
   title: 'Living Wage in Australia 2026 | CALCUFINTOR',
@@ -95,6 +96,60 @@ export default function AustraliaPage() {
           </tbody>
         </table>
       </div>
+
+      <div className="prose max-w-none text-gray-700 mt-12">
+        <h2 className="text-2xl font-bold font-heading text-gray-900 mb-3">What Is a Living Wage in Australia?</h2>
+        <p className="mb-3">
+          A living wage is the hourly pay a worker needs to cover the basic cost of living — rent, food,
+          transport, healthcare and, for parents, childcare — in the place they actually live. Australia&apos;s
+          legal minimum wage is set nationally, but living costs are not: a single adult in Sydney needs
+          A${cities[0].livingWage.single.hourly}/hour on our estimates, while Adelaide needs
+          A${cities[4].livingWage.single.hourly}/hour. That gap is exactly what a living wage measures.
+        </p>
+        <h2 className="text-2xl font-bold font-heading text-gray-900 mb-3 mt-6">Living Wage vs Minimum Wage in Australia</h2>
+        <p className="mb-3">
+          From 1 July 2026, the National Minimum Wage is <strong>A$26.44/hour</strong> (A$1,004.90/week),
+          set by the Fair Work Commission&apos;s annual wage review. Our national living wage estimate for a
+          single adult is A${country.livingWage.single.hourly}/hour — slightly above the legal minimum
+          nationally, but well above it in Sydney (A${cities[0].livingWage.single.hourly}/hour) and Melbourne
+          (A${cities[1].livingWage.single.hourly}/hour), where rent absorbs the largest share of income. For
+          families the gap widens: a single parent with one child needs an estimated
+          A${country.livingWage.singleParent1Child.hourly}/hour nationally.
+        </p>
+        <h2 className="text-2xl font-bold font-heading text-gray-900 mb-3 mt-6">How We Calculate It</h2>
+        <p>
+          Each city&apos;s living wage is built from local costs: median 1-bedroom rent, groceries, public
+          transport, utilities, healthcare and childcare, divided across a standard full-time working year.
+          Figures are estimates for comparison between cities and household types — your own number will
+          vary with your suburb, housing and family situation. Sources: Fair Work Ombudsman (minimum wage),
+          ABS earnings data, and published city rent and cost data, reviewed for {year}.
+        </p>
+      </div>
+
+      <FAQBlock
+        items={[
+          {
+            q: 'What is the living wage in Australia in 2026?',
+            a: `Our estimate for a single adult is A${country.livingWage.single.hourly}/hour nationally (A${country.livingWage.single.annual.toLocaleString()}/year), ranging from A${cities[4].livingWage.single.hourly}/hour in Adelaide to A${cities[0].livingWage.single.hourly}/hour in Sydney.`,
+          },
+          {
+            q: 'What is the minimum wage in Australia in 2026?',
+            a: 'The National Minimum Wage is A$26.44/hour (A$1,004.90 per week for a full-time employee) from 1 July 2026, set by the Fair Work Commission. Most employees are covered by an award, which may set a higher rate for their job.',
+          },
+          {
+            q: 'Which Australian city has the highest living wage?',
+            a: `Sydney, at A${cities[0].livingWage.single.hourly}/hour for a single adult, driven by the country's highest rents (about A${cities[0].costs.rent1br.toLocaleString()}/month for a 1-bedroom home). Melbourne is second at A${cities[1].livingWage.single.hourly}/hour.`,
+          },
+          {
+            q: 'Is the minimum wage a living wage in Australia?',
+            a: `Nationally the two are now close for a single adult (A$26.44 minimum vs A${country.livingWage.single.hourly}/hour living wage), but in Sydney and Melbourne the living wage is far above the minimum, and for couples and single parents the gap is large everywhere.`,
+          },
+          {
+            q: 'How is a living wage different from the minimum wage?',
+            a: 'The minimum wage is a legal floor set by the Fair Work Commission. A living wage is calculated from actual living costs in each city and household type, so it changes by location — the minimum wage does not.',
+          },
+        ]}
+      />
     </div>
   )
 }

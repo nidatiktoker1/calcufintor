@@ -57,7 +57,7 @@ export const australiaData: AustraliaData = {
     code: "AU",
     currency: "AUD",
     symbol: "A$",
-    minWage: 23.23,
+    minWage: 26.44,
     avgWage: 38.50,
     livingWage: {
       single: { hourly: 27.40, monthly: 4749, annual: 56992 },

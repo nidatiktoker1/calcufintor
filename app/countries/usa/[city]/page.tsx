@@ -4,6 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 import CostBreakdown from '@/components/CostBreakdown'
 import LivingWageCalc from '@/components/LivingWageCalc'
 import { usaData } from '@/data/usa'
+import FAQBlock from '@/components/FAQBlock'
 import { generateCityTitle, generateCityDescription } from '@/lib/utils'
 import { formatCurrency } from '@/lib/calculations'
 
@@ -158,6 +159,29 @@ export default function CityPage({ params }: CityPageProps) {
             {formatCurrency(city.costs.total)}/month.
           </p>
         </div>
+
+        <FAQBlock
+          items={[
+            {
+              q: `What is the living wage in ${city.name}?`,
+              a: `The living wage in ${city.name} is $${city.livingWage.single.hourly}/hour for a single adult (${formatCurrency(city.livingWage.single.annual)}/year). A couple with one worker needs $${city.livingWage.coupleOneWorker.hourly}/hour, and a single parent with one child needs $${city.livingWage.singleParent1Child.hourly}/hour, based on local housing, food, transport, healthcare and childcare costs.`,
+            },
+            {
+              q: `How much does it cost to live in ${city.name}?`,
+              a: `Basic living expenses in ${city.name} total approximately ${formatCurrency(city.costs.total)}/month for a single adult, including a 1-bedroom rent of ${formatCurrency(city.costs.rent1br)}. The cost index is ${city.costIndex} (US average = 100), so ${city.name} is ${city.vsNationalAvg} versus the national average.`,
+            },
+            {
+              q: `What is the average rent in ${city.name}?`,
+              a: `A 1-bedroom apartment in ${city.name} rents for about ${formatCurrency(city.costs.rent1br)}/month and a 2-bedroom for about ${formatCurrency(city.costs.rent2br)}/month. At the local living wage, the 1-bedroom rent takes up roughly ${Math.round((city.costs.rent1br / city.livingWage.single.monthly) * 100)}% of a single adult's monthly income.`,
+            },
+            {
+              q: `Is ${city.name} more expensive than the average US city?`,
+              a: city.vsNationalAvg.startsWith('+')
+                ? `Yes. With a cost index of ${city.costIndex} against a US average of 100, ${city.name} is ${city.vsNationalAvg} more expensive than the national average, which is why its living wage of $${city.livingWage.single.hourly}/hour sits above the national figure.`
+                : `No. With a cost index of ${city.costIndex} against a US average of 100, ${city.name} is ${city.vsNationalAvg} compared with the national average, so its living wage of $${city.livingWage.single.hourly}/hour sits below the national figure.`,
+            },
+          ]}
+        />
       </div>
     </>
   )

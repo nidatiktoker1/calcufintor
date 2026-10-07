@@ -3,6 +3,7 @@ import LivingWageCalc from '@/components/LivingWageCalc'
 import CityCompareTable from '@/components/CityCompareTable'
 import Breadcrumb from '@/components/Breadcrumb'
 import { usaData } from '@/data/usa'
+import FAQBlock from '@/components/FAQBlock'
 
 export const metadata: Metadata = {
   title: 'Living Wage Calculator USA 2026 | CALCUFINTOR',
@@ -74,6 +75,31 @@ export default function LivingWagePage() {
             Wages are calculated for a standard 2,080 work hours per year (40 hours/week, 52 weeks).
           </p>
         </div>
+
+        <FAQBlock
+          items={[
+            {
+              q: 'What is a living wage?',
+              a: `A living wage is the minimum hourly income needed to cover basic living costs — housing, food, healthcare, transport and childcare — in a specific place. The US national average for a single adult is about $${usaData.country.livingWage.single.hourly}/hour, but it ranges from under $18/hour in the cheapest major cities to over $43/hour in San Francisco.`,
+            },
+            {
+              q: 'How is the living wage calculated?',
+              a: 'We follow the MIT Living Wage framework: add up typical local costs (rent, food, transportation, healthcare, childcare and other necessities) for each household type, then convert the annual total into an hourly wage over 2,080 work hours per year.',
+            },
+            {
+              q: 'What is the difference between the living wage and the minimum wage?',
+              a: `The federal minimum wage is $${usaData.country.minWage}/hour and has not changed since 2009. The living wage is not a law — it is the amount a worker actually needs to live on in their city, which is two to five times the federal minimum in most major US cities.`,
+            },
+            {
+              q: 'Which US city has the highest living wage?',
+              a: 'San Francisco, at about $43/hour for a single adult, followed by New York City at about $36/hour. The cheapest major cities in our data are Memphis and Detroit, at about $18/hour.',
+            },
+            {
+              q: 'How much does a family need to earn to live in New York City?',
+              a: 'On our 2026 estimates, a single adult in New York City needs $36.12/hour ($75,120/year). A couple with one worker needs $72.24/hour, and a single parent with one child needs $65.50/hour, mainly because of rent and childcare costs.',
+            },
+          ]}
+        />
       </div>
     </>
   )

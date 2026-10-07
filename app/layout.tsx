@@ -16,8 +16,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   verification: {
-    // Paste your Google Search Console verification code here, e.g.:
-    // google: 'abc123xyz',
+    google: 't1xiFNMYDWqTVy4n8G4rREKo4cwzXk60B_a930ND1QA',
   },
 }
 

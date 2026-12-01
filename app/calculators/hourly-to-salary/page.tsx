@@ -5,10 +5,10 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Hourly to Salary Calculator 2026 | CALCUFINTOR',
   description: 'Convert your hourly wage to annual salary instantly. See daily, weekly, biweekly, monthly and yearly pay. Works for any hours per week or weeks per year.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/hourly-to-salary' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/hourly-to-salary' },
   openGraph: {
     title: 'Hourly to Salary Calculator 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/hourly-to-salary',
+    url: 'https://calcufintor.com/calculators/hourly-to-salary',
   },
 }
 

@@ -8,10 +8,10 @@ import { usaData } from '@/data/usa'
 export const metadata: Metadata = {
   title: 'Cost of Living Calculator USA 2026 | CALCUFINTOR',
   description: 'Compare cost of living between US cities. Find out how your salary adjusts when moving from New York, LA, Chicago, Houston, or Phoenix.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/cost-of-living' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/cost-of-living' },
   openGraph: {
     title: 'Cost of Living Calculator USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/cost-of-living',
+    url: 'https://calcufintor.com/calculators/cost-of-living',
   },
 }
 
@@ -19,7 +19,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Cost of Living Calculator USA',
-  url: 'https://calcufintor.vercel.app/calculators/cost-of-living',
+  url: 'https://calcufintor.com/calculators/cost-of-living',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
   description: 'Compare cost of living between major US cities',

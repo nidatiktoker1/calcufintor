@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: post.metaTitle,
     description: post.metaDescription,
-    alternates: { canonical: `https://calcufintor.vercel.app/blog/${post.slug}` },
+    alternates: { canonical: `https://calcufintor.com/blog/${post.slug}` },
     openGraph: {
       title: post.metaTitle,
       description: post.metaDescription,
-      url: `https://calcufintor.vercel.app/blog/${post.slug}`,
+      url: `https://calcufintor.com/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.publishedDate,
       modifiedTime: post.updatedDate,
@@ -341,7 +341,7 @@ export default function BlogPostPage({ params }: Props) {
     dateModified: post.updatedDate,
     author: { '@type': 'Organization', name: 'CALCUFINTOR' },
     publisher: { '@type': 'Organization', name: 'CALCUFINTOR' },
-    mainEntityOfPage: `https://calcufintor.vercel.app/blog/${post.slug}`,
+    mainEntityOfPage: `https://calcufintor.com/blog/${post.slug}`,
   }
 
   return (

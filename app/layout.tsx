@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 export const metadata: Metadata = {
   title: 'CALCUFINTOR — USA Financial Calculators',
   description: 'Free living wage, cost of living, and salary comparison calculators for major US cities. Make smarter financial decisions with real data.',
-  metadataBase: new URL('https://calcufintor.vercel.app'),
+  metadataBase: new URL('https://calcufintor.com'),
   openGraph: {
     siteName: 'CALCUFINTOR',
     type: 'website',

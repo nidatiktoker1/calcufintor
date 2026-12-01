@@ -5,8 +5,8 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Financial Calculators USA 2026 | CALCUFINTOR',
   description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, and savings rate tools.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators' },
-  openGraph: { title: 'Financial Calculators USA 2026 | CALCUFINTOR', url: 'https://calcufintor.vercel.app/calculators' },
+  alternates: { canonical: 'https://calcufintor.com/calculators' },
+  openGraph: { title: 'Financial Calculators USA 2026 | CALCUFINTOR', url: 'https://calcufintor.com/calculators' },
 }
 
 const CALCULATORS = [

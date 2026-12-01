@@ -22,11 +22,11 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
   return {
     title: generateCityTitle(city.name),
     description: generateCityDescription(city),
-    alternates: { canonical: `https://calcufintor.vercel.app/countries/usa/${city.id}` },
+    alternates: { canonical: `https://calcufintor.com/countries/usa/${city.id}` },
     openGraph: {
       title: generateCityTitle(city.name),
       description: generateCityDescription(city),
-      url: `https://calcufintor.vercel.app/countries/usa/${city.id}`,
+      url: `https://calcufintor.com/countries/usa/${city.id}`,
     },
   }
 }
@@ -41,7 +41,7 @@ export default function CityPage({ params }: CityPageProps) {
     '@context': 'https://schema.org',
     '@type': 'City',
     name: city.name,
-    url: `https://calcufintor.vercel.app/countries/usa/${city.id}`,
+    url: `https://calcufintor.com/countries/usa/${city.id}`,
     description: generateCityDescription(city),
     containedInPlace: {
       '@type': 'Country',
@@ -53,9 +53,9 @@ export default function CityPage({ params }: CityPageProps) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://calcufintor.vercel.app' },
-      { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://calcufintor.vercel.app/countries/usa' },
-      { '@type': 'ListItem', position: 3, name: city.name, item: `https://calcufintor.vercel.app/countries/usa/${city.id}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://calcufintor.com' },
+      { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://calcufintor.com/countries/usa' },
+      { '@type': 'ListItem', position: 3, name: city.name, item: `https://calcufintor.com/countries/usa/${city.id}` },
     ],
   }
 

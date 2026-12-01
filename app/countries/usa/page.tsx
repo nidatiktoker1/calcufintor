@@ -8,10 +8,10 @@ import { formatCurrency } from '@/lib/calculations'
 export const metadata: Metadata = {
   title: 'Living Wage in USA 2026 | CALCUFINTOR',
   description: `The US national living wage is $${usaData.country.livingWage.single.hourly}/hr for a single adult. Compare wages and cost of living across major US cities.`,
-  alternates: { canonical: 'https://calcufintor.vercel.app/countries/usa' },
+  alternates: { canonical: 'https://calcufintor.com/countries/usa' },
   openGraph: {
     title: 'Living Wage in USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/countries/usa',
+    url: 'https://calcufintor.com/countries/usa',
   },
 }
 
@@ -19,7 +19,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'Country',
   name: 'United States',
-  url: 'https://calcufintor.vercel.app/countries/usa',
+  url: 'https://calcufintor.com/countries/usa',
 }
 
 export default function USAPage() {

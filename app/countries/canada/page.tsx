@@ -8,10 +8,10 @@ import { formatCurrency } from '@/lib/calculations'
 export const metadata: Metadata = {
   title: 'Living Wage in Canada 2026 | CALCUFINTOR',
   description: `Canada national living wage is CA$${canadaData.country.livingWage.single.hourly}/hr. Compare wages and cost of living across Toronto, Vancouver, Montreal, Calgary and more.`,
-  alternates: { canonical: 'https://calcufintor.vercel.app/countries/canada' },
+  alternates: { canonical: 'https://calcufintor.com/countries/canada' },
   openGraph: {
     title: 'Living Wage in Canada 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/countries/canada',
+    url: 'https://calcufintor.com/countries/canada',
   },
 }
 

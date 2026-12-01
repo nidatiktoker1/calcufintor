@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'About CALCUFINTOR — USA Financial Calculators',
   description: 'Learn about CALCUFINTOR, the free USA financial calculator platform for living wage, cost of living, and salary comparison data.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/about' },
+  alternates: { canonical: 'https://calcufintor.com/about' },
 }
 
 export default function AboutPage() {

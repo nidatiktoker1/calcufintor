@@ -17,8 +17,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `Cost of Living in ${city.name} ${year} | CALCUFINTOR`,
     description: `Living wage in ${city.name} is £${city.livingWage.single.hourly}/hr (£${city.livingWage.single.annual.toLocaleString()}/year). See rent, groceries, and transport costs.`,
-    alternates: { canonical: `https://calcufintor.vercel.app/countries/uk/${city.id}` },
-    openGraph: { url: `https://calcufintor.vercel.app/countries/uk/${city.id}` },
+    alternates: { canonical: `https://calcufintor.com/countries/uk/${city.id}` },
+    openGraph: { url: `https://calcufintor.com/countries/uk/${city.id}` },
   }
 }
 
@@ -31,7 +31,7 @@ export default function UKCityPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'City',
     name: city.name,
-    url: `https://calcufintor.vercel.app/countries/uk/${city.id}`,
+    url: `https://calcufintor.com/countries/uk/${city.id}`,
     containedInPlace: { '@type': 'Country', name: 'United Kingdom' },
   }
 

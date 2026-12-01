@@ -10,11 +10,11 @@ import { blogPosts } from '@/data/blog/posts'
 export const metadata: Metadata = {
   title: 'USA Financial Calculators 2026 | CALCUFINTOR',
   description: 'Free living wage, cost of living, salary comparison, tax, rent affordability and savings rate calculators for the USA, Canada, UK and Australia.',
-  alternates: { canonical: 'https://calcufintor.vercel.app' },
+  alternates: { canonical: 'https://calcufintor.com' },
   openGraph: {
     title: 'USA Financial Calculators 2026 | CALCUFINTOR',
     description: 'Free financial calculators for the USA, Canada, UK and Australia.',
-    url: 'https://calcufintor.vercel.app',
+    url: 'https://calcufintor.com',
   },
 }
 
@@ -38,7 +38,7 @@ const homePageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'CALCUFINTOR',
-  url: 'https://calcufintor.vercel.app',
+  url: 'https://calcufintor.com',
   description: 'Free financial calculators for USA, Canada, UK and Australia — living wage, cost of living, salary comparison and more.',
 }
 

@@ -17,8 +17,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `Cost of Living in ${city.name} ${year} | CALCUFINTOR`,
     description: `Living wage in ${city.name} is A$${city.livingWage.single.hourly}/hr (A$${city.livingWage.single.annual.toLocaleString()}/year). See rent, transport, and groceries breakdown.`,
-    alternates: { canonical: `https://calcufintor.vercel.app/countries/australia/${city.id}` },
-    openGraph: { url: `https://calcufintor.vercel.app/countries/australia/${city.id}` },
+    alternates: { canonical: `https://calcufintor.com/countries/australia/${city.id}` },
+    openGraph: { url: `https://calcufintor.com/countries/australia/${city.id}` },
   }
 }
 
@@ -31,7 +31,7 @@ export default function AustraliaCityPage({ params }: Props) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org', '@type': 'City', name: city.name,
-        url: `https://calcufintor.vercel.app/countries/australia/${city.id}`,
+        url: `https://calcufintor.com/countries/australia/${city.id}`,
         containedInPlace: { '@type': 'Country', name: 'Australia' },
       }) }} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">

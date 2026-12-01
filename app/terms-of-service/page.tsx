@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Terms of Service | CALCUFINTOR',
   description: 'Terms of service for CALCUFINTOR — USA financial calculators.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/terms-of-service' },
+  alternates: { canonical: 'https://calcufintor.com/terms-of-service' },
 }
 
 export default function TermsPage() {

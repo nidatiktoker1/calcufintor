@@ -7,8 +7,8 @@ import FAQBlock from '@/components/FAQBlock'
 export const metadata: Metadata = {
   title: 'Living Wage in Australia 2026 | CALCUFINTOR',
   description: `Australia national living wage is A$${australiaData.country.livingWage.single.hourly}/hr. Compare wages and cost of living across Sydney, Melbourne, Brisbane, Perth and more.`,
-  alternates: { canonical: 'https://calcufintor.vercel.app/countries/australia' },
-  openGraph: { title: 'Living Wage in Australia 2026 | CALCUFINTOR', url: 'https://calcufintor.vercel.app/countries/australia' },
+  alternates: { canonical: 'https://calcufintor.com/countries/australia' },
+  openGraph: { title: 'Living Wage in Australia 2026 | CALCUFINTOR', url: 'https://calcufintor.com/countries/australia' },
 }
 
 export default function AustraliaPage() {

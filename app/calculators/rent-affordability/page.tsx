@@ -9,10 +9,10 @@ import { formatCurrency } from '@/lib/calculations'
 export const metadata: Metadata = {
   title: 'Rent Affordability Calculator USA 2026 | CALCUFINTOR',
   description: 'Find out how much rent you can afford in any US city. Based on the 30% rule and 50/30/20 budget method. Compare affordability across 25 US cities.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/rent-affordability' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/rent-affordability' },
   openGraph: {
     title: 'Rent Affordability Calculator USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/rent-affordability',
+    url: 'https://calcufintor.com/calculators/rent-affordability',
   },
 }
 

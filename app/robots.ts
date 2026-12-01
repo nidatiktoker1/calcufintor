@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://calcufintor.vercel.app/sitemap.xml',
+    sitemap: 'https://calcufintor.com/sitemap.xml',
   }
 }

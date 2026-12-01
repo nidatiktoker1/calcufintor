@@ -6,8 +6,8 @@ import { ukData } from '@/data/uk'
 export const metadata: Metadata = {
   title: 'Living Wage in UK 2026 | CALCUFINTOR',
   description: `UK national living wage is £${ukData.country.livingWage.single.hourly}/hr. Compare wages and cost of living across London, Manchester, Birmingham, Edinburgh and more.`,
-  alternates: { canonical: 'https://calcufintor.vercel.app/countries/uk' },
-  openGraph: { title: 'Living Wage in UK 2026 | CALCUFINTOR', url: 'https://calcufintor.vercel.app/countries/uk' },
+  alternates: { canonical: 'https://calcufintor.com/countries/uk' },
+  openGraph: { title: 'Living Wage in UK 2026 | CALCUFINTOR', url: 'https://calcufintor.com/countries/uk' },
 }
 
 export default function UKPage() {

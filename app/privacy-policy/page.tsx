@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Privacy Policy | CALCUFINTOR',
   description: 'Privacy policy for CALCUFINTOR — USA financial calculators.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/privacy-policy' },
+  alternates: { canonical: 'https://calcufintor.com/privacy-policy' },
 }
 
 export default function PrivacyPolicyPage() {

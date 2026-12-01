@@ -5,10 +5,10 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Savings Rate Calculator 2026 | CALCUFINTOR',
   description: 'Calculate your personal savings rate, monthly savings, and estimated years to retirement. See how your savings rate compares to financial benchmarks.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/savings-rate' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/savings-rate' },
   openGraph: {
     title: 'Savings Rate Calculator 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/savings-rate',
+    url: 'https://calcufintor.com/calculators/savings-rate',
   },
 }
 
@@ -16,7 +16,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Savings Rate Calculator',
-  url: 'https://calcufintor.vercel.app/calculators/savings-rate',
+  url: 'https://calcufintor.com/calculators/savings-rate',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },

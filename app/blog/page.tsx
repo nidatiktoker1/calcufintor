@@ -6,10 +6,10 @@ import { blogPosts } from '@/data/blog/posts'
 export const metadata: Metadata = {
   title: 'Financial Insights Blog 2026 | CALCUFINTOR',
   description: 'In-depth guides and data reports on cost of living, salary comparisons, and financial planning for major US cities. Updated regularly.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/blog' },
+  alternates: { canonical: 'https://calcufintor.com/blog' },
   openGraph: {
     title: 'Financial Insights Blog 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/blog',
+    url: 'https://calcufintor.com/blog',
   },
 }
 

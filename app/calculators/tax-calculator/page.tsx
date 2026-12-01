@@ -5,10 +5,10 @@ import Breadcrumb from '@/components/Breadcrumb'
 export const metadata: Metadata = {
   title: 'Federal Income Tax Calculator USA 2026 | CALCUFINTOR',
   description: 'Calculate your 2026 US federal income tax, effective tax rate, and take-home pay. Based on official IRS 2026 tax brackets for single filers.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/tax-calculator' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/tax-calculator' },
   openGraph: {
     title: 'Federal Income Tax Calculator USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/tax-calculator',
+    url: 'https://calcufintor.com/calculators/tax-calculator',
   },
 }
 
@@ -16,7 +16,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Federal Income Tax Calculator USA 2026',
-  url: 'https://calcufintor.vercel.app/calculators/tax-calculator',
+  url: 'https://calcufintor.com/calculators/tax-calculator',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },

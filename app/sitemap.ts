@@ -6,7 +6,7 @@ import { australiaData } from '@/data/australia'
 import { blogPosts } from '@/data/blog/posts'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const BASE = 'https://calcufintor.vercel.app'
+  const BASE = 'https://calcufintor.com'
   const now = new Date()
 
   const staticPages: MetadataRoute.Sitemap = [

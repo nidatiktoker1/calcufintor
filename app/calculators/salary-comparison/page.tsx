@@ -7,10 +7,10 @@ import { usaData } from '@/data/usa'
 export const metadata: Metadata = {
   title: 'Salary Comparison Tool USA 2026 | CALCUFINTOR',
   description: 'Find out what salary you need in any US city to maintain your lifestyle. Compare pay between New York, Los Angeles, Chicago, Houston, and Phoenix.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/salary-comparison' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/salary-comparison' },
   openGraph: {
     title: 'Salary Comparison Tool USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/salary-comparison',
+    url: 'https://calcufintor.com/calculators/salary-comparison',
   },
 }
 
@@ -18,7 +18,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Salary Comparison Tool USA',
-  url: 'https://calcufintor.vercel.app/calculators/salary-comparison',
+  url: 'https://calcufintor.com/calculators/salary-comparison',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
   description: 'Compare equivalent salaries across major US cities',

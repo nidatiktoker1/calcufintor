@@ -8,10 +8,10 @@ import FAQBlock from '@/components/FAQBlock'
 export const metadata: Metadata = {
   title: 'Living Wage Calculator USA 2026 | CALCUFINTOR',
   description: 'Calculate the living wage for any US city by family type. Compare hourly, monthly, and annual living wages across New York, LA, Chicago, Houston, Phoenix.',
-  alternates: { canonical: 'https://calcufintor.vercel.app/calculators/living-wage' },
+  alternates: { canonical: 'https://calcufintor.com/calculators/living-wage' },
   openGraph: {
     title: 'Living Wage Calculator USA 2026 | CALCUFINTOR',
-    url: 'https://calcufintor.vercel.app/calculators/living-wage',
+    url: 'https://calcufintor.com/calculators/living-wage',
   },
 }
 
@@ -19,7 +19,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Living Wage Calculator USA',
-  url: 'https://calcufintor.vercel.app/calculators/living-wage',
+  url: 'https://calcufintor.com/calculators/living-wage',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
   description: 'Calculate the living wage for US cities by family type',

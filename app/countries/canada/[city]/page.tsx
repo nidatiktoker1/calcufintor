@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `Cost of Living in ${city.name} ${year} | CALCUFINTOR`,
     description: `Living wage in ${city.name} is CA$${city.livingWage.single.hourly}/hr (CA$${city.livingWage.single.annual.toLocaleString()}/year). See full cost breakdown for rent, food, and transport.`,
-    alternates: { canonical: `https://calcufintor.vercel.app/countries/canada/${city.id}` },
-    openGraph: { url: `https://calcufintor.vercel.app/countries/canada/${city.id}` },
+    alternates: { canonical: `https://calcufintor.com/countries/canada/${city.id}` },
+    openGraph: { url: `https://calcufintor.com/countries/canada/${city.id}` },
   }
 }
 
@@ -32,7 +32,7 @@ export default function CanadaCityPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'City',
     name: city.name,
-    url: `https://calcufintor.vercel.app/countries/canada/${city.id}`,
+    url: `https://calcufintor.com/countries/canada/${city.id}`,
     containedInPlace: { '@type': 'Country', name: 'Canada' },
   }
 
@@ -40,9 +40,9 @@ export default function CanadaCityPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://calcufintor.vercel.app' },
-      { '@type': 'ListItem', position: 2, name: 'Canada', item: 'https://calcufintor.vercel.app/countries/canada' },
-      { '@type': 'ListItem', position: 3, name: city.name, item: `https://calcufintor.vercel.app/countries/canada/${city.id}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://calcufintor.com' },
+      { '@type': 'ListItem', position: 2, name: 'Canada', item: 'https://calcufintor.com/countries/canada' },
+      { '@type': 'ListItem', position: 3, name: city.name, item: `https://calcufintor.com/countries/canada/${city.id}` },
     ],
   }
 

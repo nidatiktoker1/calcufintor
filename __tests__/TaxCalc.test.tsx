@@ -44,6 +44,29 @@ describe('TaxCalc', () => {
     expect(screen.getByText('Taxable Income')).toBeInTheDocument()
   })
 
+  it('calculates correct 2026 federal tax for $75,000 single', () => {
+    render(<TaxCalc />)
+    // 2026 single: $16,100 standard deduction, brackets from Rev. Proc. 2025-32
+    expect(screen.getByText('$7,670')).toBeInTheDocument()
+    expect(screen.getByText('$61,592')).toBeInTheDocument()
+    expect(screen.getByText('17.9%')).toBeInTheDocument()
+  })
+
+  it('applies the 2026 Social Security wage cap at $200,000', () => {
+    render(<TaxCalc />)
+    const input = screen.getByLabelText(/annual gross income/i)
+    fireEvent.change(input, { target: { value: '200000' } })
+    // 6.2% x $184,500 cap + 1.45% x $200,000 = $14,339
+    expect(screen.getByText('$14,339')).toBeInTheDocument()
+  })
+
+  it('recalculates for married filing jointly', () => {
+    render(<TaxCalc />)
+    fireEvent.change(screen.getByLabelText(/filing status/i), { target: { value: 'marriedJoint' } })
+    // $75,000 MFJ 2026: $32,200 standard deduction -> $4,640 federal tax
+    expect(screen.getByText('$4,640')).toBeInTheDocument()
+  })
+
   it('shows disclaimer text', () => {
     render(<TaxCalc />)
     expect(screen.getByText(/federal tax only/i)).toBeInTheDocument()

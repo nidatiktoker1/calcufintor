@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import Link from 'next/link'
 import Breadcrumb from '@/components/Breadcrumb'
 import CostBreakdown from '@/components/CostBreakdown'
 import LivingWageCalc from '@/components/LivingWageCalc'
@@ -74,7 +75,7 @@ export default function CityPage({ params }: CityPageProps) {
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-8">
           <div>
             <h1 className="text-3xl sm:text-4xl font-bold font-heading text-gray-900 mb-1">
-              Cost of Living in {city.name} {year}
+              Living Wage & Cost of Living in {city.name} {year}
             </h1>
             <p className="text-gray-500">{city.name}, {city.state} · Population {city.population.toLocaleString()}</p>
           </div>
@@ -111,9 +112,6 @@ export default function CityPage({ params }: CityPageProps) {
 
           {/* Living wage calculator pre-set to this city */}
           <div>
-            <h2 className="text-xl font-bold font-heading text-gray-900 mb-4">
-              Living Wage Calculator
-            </h2>
             <LivingWageCalc />
           </div>
         </div>
@@ -153,10 +151,21 @@ export default function CityPage({ params }: CityPageProps) {
             at least ${city.livingWage.single.hourly}/hour (${city.livingWage.single.annual.toLocaleString()}/year)
             to cover basic living expenses.
           </p>
-          <p>
+          <p className="mb-3">
             The average 1-bedroom apartment in {city.name} rents for {formatCurrency(city.costs.rent1br)}/month,
             and total estimated monthly expenses (excluding 2BR rent and childcare) come to approximately{' '}
             {formatCurrency(city.costs.total)}/month.
+          </p>
+          <p>
+            Compare {city.name} with other cities in our{' '}
+            <Link href="/calculators/living-wage" className="text-primary font-medium hover:underline">
+              living wage calculator
+            </Link>
+            , or check what rent fits your income with the{' '}
+            <Link href="/calculators/rent-affordability" className="text-primary font-medium hover:underline">
+              rent affordability calculator
+            </Link>
+            .
           </p>
         </div>
 

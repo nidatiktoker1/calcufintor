@@ -25,7 +25,7 @@ const CALCULATORS = [
     keywords: ['cost comparison', 'relocation', 'city budget'],
   },
   {
-    title: 'Salary Comparison Tool',
+    title: 'Salary Comparison Calculator',
     description: 'Calculate the equivalent salary you need in any US city to maintain your current standard of living.',
     href: '/calculators/salary-comparison',
     icon: '📊',

@@ -3,56 +3,93 @@
 import { useState } from 'react'
 import { formatCurrency } from '@/lib/calculations'
 
-const TAX_BRACKETS_2026 = [
-  { min: 0, max: 11600, rate: 0.10 },
-  { min: 11600, max: 47150, rate: 0.12 },
-  { min: 47150, max: 100525, rate: 0.22 },
-  { min: 100525, max: 191950, rate: 0.24 },
-  { min: 191950, max: 243725, rate: 0.32 },
-  { min: 243725, max: 609350, rate: 0.35 },
-  { min: 609350, max: Infinity, rate: 0.37 },
-]
+// 2026 federal brackets and standard deductions (IRS Rev. Proc. 2025-32).
+// Thresholds are the top of each bracket, on taxable income.
+type FilingStatus = 'single' | 'marriedJoint' | 'headOfHousehold'
 
-const STANDARD_DEDUCTION = 14600 // 2026 single filer
+const TAX_BRACKETS_2026: Record<FilingStatus, { max: number; rate: number }[]> = {
+  single: [
+    { max: 12400, rate: 0.10 },
+    { max: 50400, rate: 0.12 },
+    { max: 105700, rate: 0.22 },
+    { max: 201775, rate: 0.24 },
+    { max: 256225, rate: 0.32 },
+    { max: 640600, rate: 0.35 },
+    { max: Infinity, rate: 0.37 },
+  ],
+  marriedJoint: [
+    { max: 24800, rate: 0.10 },
+    { max: 100800, rate: 0.12 },
+    { max: 211400, rate: 0.22 },
+    { max: 403550, rate: 0.24 },
+    { max: 512450, rate: 0.32 },
+    { max: 768700, rate: 0.35 },
+    { max: Infinity, rate: 0.37 },
+  ],
+  headOfHousehold: [
+    { max: 17700, rate: 0.10 },
+    { max: 67450, rate: 0.12 },
+    { max: 105700, rate: 0.22 },
+    { max: 201750, rate: 0.24 },
+    { max: 256200, rate: 0.32 },
+    { max: 640600, rate: 0.35 },
+    { max: Infinity, rate: 0.37 },
+  ],
+}
 
-function calculateFederalTax(income: number): number {
-  const taxableIncome = Math.max(0, income - STANDARD_DEDUCTION)
+const STANDARD_DEDUCTIONS_2026: Record<FilingStatus, number> = {
+  single: 16100,
+  marriedJoint: 32200,
+  headOfHousehold: 24150,
+}
+
+// 2026 Social Security wage base (SSA)
+const SOCIAL_SECURITY_WAGE_CAP_2026 = 184500
+
+function calculateFederalTax(income: number, filingStatus: FilingStatus): number {
+  const taxableIncome = Math.max(0, income - STANDARD_DEDUCTIONS_2026[filingStatus])
   let tax = 0
-  for (const bracket of TAX_BRACKETS_2026) {
-    if (taxableIncome <= bracket.min) break
-    const taxable = Math.min(taxableIncome, bracket.max) - bracket.min
+  let bracketMin = 0
+  for (const bracket of TAX_BRACKETS_2026[filingStatus]) {
+    if (taxableIncome <= bracketMin) break
+    const taxable = Math.min(taxableIncome, bracket.max) - bracketMin
     tax += taxable * bracket.rate
+    bracketMin = bracket.max
   }
   return Math.round(tax)
 }
 
 function calculateSSMedicare(income: number): number {
-  const ss = Math.min(income, 168600) * 0.062
+  const ss = Math.min(income, SOCIAL_SECURITY_WAGE_CAP_2026) * 0.062
   const medicare = income * 0.0145
   return Math.round(ss + medicare)
 }
 
-function getEffectiveBracket(income: number): string {
-  const taxableIncome = Math.max(0, income - STANDARD_DEDUCTION)
-  for (let i = TAX_BRACKETS_2026.length - 1; i >= 0; i--) {
-    if (taxableIncome > TAX_BRACKETS_2026[i].min) {
-      return `${(TAX_BRACKETS_2026[i].rate * 100).toFixed(0)}%`
+function getEffectiveBracket(income: number, filingStatus: FilingStatus): string {
+  const taxableIncome = Math.max(0, income - STANDARD_DEDUCTIONS_2026[filingStatus])
+  const brackets = TAX_BRACKETS_2026[filingStatus]
+  let bracketMin = 0
+  for (const bracket of brackets) {
+    if (taxableIncome <= bracket.max) {
+      return taxableIncome > bracketMin ? `${(bracket.rate * 100).toFixed(0)}%` : '10%'
     }
+    bracketMin = bracket.max
   }
-  return '10%'
+  return '37%'
 }
 
 export default function TaxCalc() {
   const [income, setIncome] = useState<string>('75000')
-  const [filingStatus] = useState('single')
+  const [filingStatus, setFilingStatus] = useState<FilingStatus>('single')
 
   const incomeNum = parseFloat(income) || 0
-  const federalTax = calculateFederalTax(incomeNum)
+  const standardDeduction = STANDARD_DEDUCTIONS_2026[filingStatus]
+  const federalTax = calculateFederalTax(incomeNum, filingStatus)
   const ssMedicare = calculateSSMedicare(incomeNum)
   const totalTax = federalTax + ssMedicare
   const takeHome = incomeNum - totalTax
   const effectiveRate = incomeNum > 0 ? ((totalTax / incomeNum) * 100).toFixed(1) : '0.0'
-  const marginalRate = getEffectiveBracket(incomeNum)
+  const marginalRate = getEffectiveBracket(incomeNum, filingStatus)
 
   return (
     <div className="bg-white border border-gray-200 rounded-xl p-6">
@@ -74,10 +111,20 @@ export default function TaxCalc() {
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Filing Status</label>
-          <div className="border border-gray-300 rounded-lg px-3 py-2 bg-gray-50 text-gray-700">
-            Single (2026 standard deduction: {formatCurrency(STANDARD_DEDUCTION)})
-          </div>
+          <label htmlFor="tax-filing-status" className="block text-sm font-medium text-gray-700 mb-1">Filing Status</label>
+          <select
+            id="tax-filing-status"
+            value={filingStatus}
+            onChange={e => setFilingStatus(e.target.value as FilingStatus)}
+            className="w-full border border-gray-300 rounded-lg px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-primary"
+          >
+            <option value="single">Single</option>
+            <option value="marriedJoint">Married filing jointly</option>
+            <option value="headOfHousehold">Head of household</option>
+          </select>
+          <p className="text-xs text-gray-500 mt-1">
+            2026 standard deduction: {formatCurrency(standardDeduction)}
+          </p>
         </div>
       </div>
 
@@ -109,11 +156,11 @@ export default function TaxCalc() {
             </div>
             <div className="flex justify-between">
               <span className="text-gray-600">Standard Deduction</span>
-              <span className="font-semibold text-green-600">−{formatCurrency(STANDARD_DEDUCTION)}</span>
+              <span className="font-semibold text-green-600">−{formatCurrency(standardDeduction)}</span>
             </div>
             <div className="flex justify-between">
               <span className="text-gray-600">Taxable Income</span>
-              <span className="font-semibold">{formatCurrency(Math.max(0, incomeNum - STANDARD_DEDUCTION))}</span>
+              <span className="font-semibold">{formatCurrency(Math.max(0, incomeNum - standardDeduction))}</span>
             </div>
             <div className="flex justify-between">
               <span className="text-gray-600">Marginal Tax Bracket</span>
@@ -135,7 +182,7 @@ export default function TaxCalc() {
       )}
 
       <p className="text-xs text-gray-400 mt-4">
-        * Federal tax only. Does not include state/local taxes. Based on 2026 tax brackets for single filers.
+        * Federal tax only. Does not include state/local taxes. Based on official IRS 2026 tax brackets and standard deductions (Rev. Proc. 2025-32); Social Security tax applies to the first $184,500 of wages in 2026.
       </p>
     </div>
   )

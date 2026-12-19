@@ -55,6 +55,12 @@ describe('SavingsRateCalc', () => {
     expect(screen.getByText(/enter your income and expenses/i)).toBeInTheDocument()
   })
 
+  it('estimates ~24 years to retire at the defaults (25x expenses)', () => {
+    render(<SavingsRateCalc />)
+    // $60k income / $42k expenses: 25 x $42,000 target, 7% return -> ~24 yrs
+    expect(screen.getByText('~24 yrs')).toBeInTheDocument()
+  })
+
   it('shows retirement disclaimer note', () => {
     render(<SavingsRateCalc />)
     expect(screen.getByText(/4% safe withdrawal rate/i)).toBeInTheDocument()

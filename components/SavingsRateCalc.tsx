@@ -15,8 +15,8 @@ export default function SavingsRateCalc() {
 
   // Years to retirement (25x rule / 4% withdrawal rate)
   const yearsToRetirement = savings > 0
-    ? Math.ceil(
-        Math.log(1 + (incomeNum * 25 * 0.07) / savings) / Math.log(1.07)
+    ? Math.round(
+        Math.log(1 + (expensesNum * 25 * 0.07) / savings) / Math.log(1.07)
       )
     : null
 

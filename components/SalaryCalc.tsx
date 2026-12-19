@@ -20,7 +20,7 @@ export default function SalaryCalc() {
 
   return (
     <div className="bg-white border border-gray-200 rounded-xl p-6">
-      <h2 className="text-xl font-bold font-heading text-gray-900 mb-5">Salary Comparison Tool</h2>
+      <h2 className="text-xl font-bold font-heading text-gray-900 mb-5">Salary Comparison Calculator</h2>
 
       <div className="grid sm:grid-cols-2 gap-4 mb-4">
         <div>

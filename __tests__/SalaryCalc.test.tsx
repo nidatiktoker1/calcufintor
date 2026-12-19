@@ -4,7 +4,7 @@ import SalaryCalc from '@/components/SalaryCalc'
 describe('SalaryCalc', () => {
   it('renders heading', () => {
     render(<SalaryCalc />)
-    expect(screen.getByText('Salary Comparison Tool')).toBeInTheDocument()
+    expect(screen.getByText('Salary Comparison Calculator')).toBeInTheDocument()
   })
 
   it('renders "Living In" city select', () => {

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const CALCULATORS = [
   { title: 'Living Wage Calculator', description: 'Find the minimum hourly wage needed to cover basic living expenses in any major US city, broken down by family type.', href: '/calculators/living-wage', icon: '💰', keywords: ['living wage', 'hourly wage', 'family budget'] },
   { title: 'Cost of Living Calculator', description: 'Compare the cost of living between US cities. See how your salary stacks up when you move from one city to another.', href: '/calculators/cost-of-living', icon: '🏙️', keywords: ['cost comparison', 'city vs city', 'relocation'] },
-  { title: 'Salary Comparison Tool', description: 'Calculate the salary you need in a new city to maintain your current standard of living. Plan your relocation budget.', href: '/calculators/salary-comparison', icon: '📊', keywords: ['salary', 'relocation', 'pay adjustment'] },
+  { title: 'Salary Comparison Calculator', description: 'Calculate the salary you need in a new city to maintain your current standard of living. Plan your relocation budget.', href: '/calculators/salary-comparison', icon: '📊', keywords: ['salary', 'relocation', 'pay adjustment'] },
   { title: 'Tax Calculator', description: 'Estimate your 2026 US federal income tax, effective tax rate, and monthly take-home pay instantly.', href: '/calculators/tax-calculator', icon: '🧾', keywords: ['federal tax', 'take-home pay', 'IRS brackets'] },
   { title: 'Rent Affordability', description: 'Find out how much rent you can afford and see which US cities match your budget using the 30% rule.', href: '/calculators/rent-affordability', icon: '🏠', keywords: ['rent', 'affordability', 'housing budget'] },
   { title: 'Hourly to Salary', description: 'Convert your hourly wage to annual, monthly, weekly, and daily pay. Adjust for any hours or weeks.', href: '/calculators/hourly-to-salary', icon: '⏰', keywords: ['hourly', 'annual salary', 'wage'] },
@@ -36,10 +36,21 @@ const COUNTRIES = [
 
 const homePageSchema = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'CALCUFINTOR',
-  url: 'https://calcufintor.com',
-  description: 'Free financial calculators for USA, Canada, UK and Australia — living wage, cost of living, salary comparison and more.',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'CALCUFINTOR',
+      url: 'https://calcufintor.com',
+      description: 'Free financial calculators for USA, Canada, UK and Australia — living wage, cost of living, salary comparison and more.',
+      publisher: { '@id': 'https://calcufintor.com/#organization' },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://calcufintor.com/#organization',
+      name: 'CALCUFINTOR',
+      url: 'https://calcufintor.com',
+    },
+  ],
 }
 
 export default function HomePage() {

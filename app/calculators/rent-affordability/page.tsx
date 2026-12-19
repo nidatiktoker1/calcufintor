@@ -16,9 +16,21 @@ export const metadata: Metadata = {
   },
 }
 
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Rent Affordability Calculator USA 2026',
+  url: 'https://calcufintor.com/calculators/rent-affordability',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Web',
+  description: 'Find out how much rent you can afford in US cities using the 30% rule',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}
+
 export default function RentAffordabilityPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <Breadcrumb items={[
           { label: 'Home', href: '/' },

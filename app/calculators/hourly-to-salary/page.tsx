@@ -21,9 +21,21 @@ const COMMON_WAGES = [
   { hourly: 50.00, label: '$50/hr', annual: 104000 },
 ]
 
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Hourly to Salary Calculator 2026',
+  url: 'https://calcufintor.com/calculators/hourly-to-salary',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Web',
+  description: 'Convert an hourly wage to annual, monthly, weekly, bi-weekly and daily salary',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}
+
 export default function HourlyToSalaryPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <Breadcrumb items={[
           { label: 'Home', href: '/' },
@@ -31,7 +43,7 @@ export default function HourlyToSalaryPage() {
           { label: 'Hourly to Salary' },
         ]} />
         <h1 className="text-3xl sm:text-4xl font-bold font-heading text-gray-900 mb-3">
-          Hourly to Annual Salary Calculator 2026
+          Hourly to Salary Calculator 2026
         </h1>
         <p className="text-gray-600 mb-8 max-w-2xl">
           Convert your hourly wage to annual, monthly, weekly, bi-weekly, and daily pay.

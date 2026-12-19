@@ -78,7 +78,7 @@ export default function RentAffordabilityCalc() {
 
           {affordable.length > 0 && (
             <div className="mb-4">
-              <p className="text-sm font-semibold text-green-700 mb-2">✅ Affordable ({affordable.length} cities — 1BR under {formatCurrency(maxRent30)}/mo)</p>
+              <p className="text-sm font-semibold text-green-700 mb-2">✅ Affordable ({affordable.length} cities — 1BR at or under {formatCurrency(maxRent30)}/mo)</p>
               <div className="flex flex-wrap gap-2">
                 {affordable.map(c => (
                   <span key={c.id} className="text-xs bg-green-50 text-green-700 px-3 py-1 rounded-full border border-green-200">

@@ -11,11 +11,24 @@ export const metadata: Metadata = {
   openGraph: { title: 'Living Wage in Australia 2026 | CALCUFINTOR', url: 'https://calcufintor.com/countries/australia' },
 }
 
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Living Wage in Australia 2026',
+  url: 'https://calcufintor.com/countries/australia',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Web',
+  description: 'Compare living wages and cost of living across Australian cities',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}
+
 export default function AustraliaPage() {
   const { country, cities } = australiaData
   const year = new Date().getFullYear()
 
   return (
+    <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Australia' }]} />
 
@@ -124,6 +137,14 @@ export default function AustraliaPage() {
           vary with your suburb, housing and family situation. Sources: Fair Work Ombudsman (minimum wage),
           ABS earnings data, and published city rent and cost data, reviewed for {year}.
         </p>
+        <p className="mt-3">
+          Rent is the largest single cost in every city above. If you are weighing a move to the US,
+          our{' '}
+          <Link href="/calculators/rent-affordability" className="text-primary font-medium hover:underline">
+            rent affordability calculator
+          </Link>{' '}
+          shows how much rent a given income supports across 25 US cities.
+        </p>
       </div>
 
       <FAQBlock
@@ -151,5 +172,6 @@ export default function AustraliaPage() {
         ]}
       />
     </div>
+    </>
   )
 }

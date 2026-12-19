@@ -10,7 +10,7 @@ export default function HeroSection() {
           🇺🇸 USA Financial Data {year}
         </div>
         <h1 className="text-4xl sm:text-5xl font-bold font-heading mb-4 leading-tight">
-          Calculate Your <span className="text-gold">Financial Future</span>, Everywhere
+          Calculate Your <span className="text-gold">Financial Future,</span> Everywhere
         </h1>
         <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
           Free living wage calculators, cost of living comparisons, and salary tools for major US cities.

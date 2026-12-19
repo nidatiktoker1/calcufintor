@@ -72,7 +72,7 @@ describe('generateCityTitle', () => {
   it('generates correct title format', () => {
     const year = getYear()
     const title = generateCityTitle('New York City')
-    expect(title).toBe(`Cost of Living in New York City ${year} | CALCUFINTOR`)
+    expect(title).toBe(`Living Wage & Cost of Living in New York City ${year} | CALCUFINTOR`)
   })
 
   it('includes CALCUFINTOR brand name', () => {

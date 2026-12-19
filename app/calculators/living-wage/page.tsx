@@ -4,13 +4,14 @@ import CityCompareTable from '@/components/CityCompareTable'
 import Breadcrumb from '@/components/Breadcrumb'
 import { usaData } from '@/data/usa'
 import FAQBlock from '@/components/FAQBlock'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Living Wage Calculator USA 2026 | CALCUFINTOR',
-  description: 'Calculate the living wage for any US city by family type. Compare hourly, monthly, and annual living wages across New York, LA, Chicago, Houston, Phoenix.',
+  title: 'MIT Living Wage Calculator 2026 — Living Wage by City and Family Size',
+  description: 'MIT living wage calculator for US cities by family type. Compare hourly, monthly, and annual living wages across New York, LA, Chicago, Houston, Phoenix.',
   alternates: { canonical: 'https://calcufintor.com/calculators/living-wage' },
   openGraph: {
-    title: 'Living Wage Calculator USA 2026 | CALCUFINTOR',
+    title: 'MIT Living Wage Calculator 2026 — Living Wage by City and Family Size',
     url: 'https://calcufintor.com/calculators/living-wage',
   },
 }
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
-  name: 'Living Wage Calculator USA',
+  name: 'MIT Living Wage Calculator 2026',
   url: 'https://calcufintor.com/calculators/living-wage',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web',
@@ -37,7 +38,7 @@ export default function LivingWagePage() {
           { label: 'Living Wage' },
         ]} />
         <h1 className="text-3xl sm:text-4xl font-bold font-heading text-gray-900 mb-3">
-          Living Wage Calculator USA 2026
+          MIT Living Wage Calculator USA 2026
         </h1>
         <p className="text-gray-600 mb-8 max-w-2xl">
           Find the minimum hourly wage needed to cover basic living expenses for different family types in major US cities.
@@ -65,14 +66,32 @@ export default function LivingWagePage() {
           <p className="mb-3">
             The national average living wage for a single adult is approximately $
             {usaData.country.livingWage.single.hourly}/hour (${usaData.country.livingWage.single.annual.toLocaleString()}/year),
-            but this varies dramatically by city. In New York City, a single adult needs over $36/hour —
-            nearly 5x the federal minimum wage.
+            but this varies dramatically by city. In{' '}
+            <Link href="/countries/usa/new-york" className="text-primary font-medium hover:underline">
+              New York City
+            </Link>
+            , a single adult needs over $36/hour — nearly 5x the federal minimum wage.
           </p>
           <h2 className="text-2xl font-bold font-heading text-gray-900 mb-3 mt-6">How We Calculate Living Wage</h2>
-          <p>
+          <p className="mb-3">
             Our calculations are based on MIT&apos;s Living Wage framework, adjusted for current local
             cost-of-living data including rent, food, transportation, healthcare, and childcare costs.
             Wages are calculated for a standard 2,080 work hours per year (40 hours/week, 52 weeks).
+          </p>
+          <p>
+            Rent is usually the biggest part of that budget, so check what you can actually afford with our{' '}
+            <Link href="/calculators/rent-affordability" className="text-primary font-medium hover:underline">
+              rent affordability calculator
+            </Link>
+            . Planning a move? Compare cities with the{' '}
+            <Link href="/calculators/cost-of-living" className="text-primary font-medium hover:underline">
+              cost of living calculator
+            </Link>
+            , and see what you keep after federal tax with the{' '}
+            <Link href="/calculators/tax-calculator" className="text-primary font-medium hover:underline">
+              income tax calculator
+            </Link>
+            .
           </p>
         </div>
 

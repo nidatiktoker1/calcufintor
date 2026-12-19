@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Federal Income Tax Calculator USA 2026 | CALCUFINTOR',
-  description: 'Calculate your 2026 US federal income tax, effective tax rate, and take-home pay. Based on official IRS 2026 tax brackets for single filers.',
+  description: 'Calculate your 2026 US federal income tax, effective tax rate, and take-home pay. Based on official IRS 2026 tax brackets for single, married filing jointly, and head of household.',
   alternates: { canonical: 'https://calcufintor.com/calculators/tax-calculator' },
   openGraph: {
     title: 'Federal Income Tax Calculator USA 2026 | CALCUFINTOR',
@@ -23,13 +23,13 @@ const schema = {
 }
 
 const TAX_BRACKETS = [
-  { rate: '10%', single: '$0 – $11,600' },
-  { rate: '12%', single: '$11,600 – $47,150' },
-  { rate: '22%', single: '$47,150 – $100,525' },
-  { rate: '24%', single: '$100,525 – $191,950' },
-  { rate: '32%', single: '$191,950 – $243,725' },
-  { rate: '35%', single: '$243,725 – $609,350' },
-  { rate: '37%', single: 'Over $609,350' },
+  { rate: '10%', single: '$0 – $12,400', marriedJoint: '$0 – $24,800', headOfHousehold: '$0 – $17,700' },
+  { rate: '12%', single: '$12,400 – $50,400', marriedJoint: '$24,800 – $100,800', headOfHousehold: '$17,700 – $67,450' },
+  { rate: '22%', single: '$50,400 – $105,700', marriedJoint: '$100,800 – $211,400', headOfHousehold: '$67,450 – $105,700' },
+  { rate: '24%', single: '$105,700 – $201,775', marriedJoint: '$211,400 – $403,550', headOfHousehold: '$105,700 – $201,750' },
+  { rate: '32%', single: '$201,775 – $256,225', marriedJoint: '$403,550 – $512,450', headOfHousehold: '$201,750 – $256,200' },
+  { rate: '35%', single: '$256,225 – $640,600', marriedJoint: '$512,450 – $768,700', headOfHousehold: '$256,200 – $640,600' },
+  { rate: '37%', single: 'Over $640,600', marriedJoint: 'Over $768,700', headOfHousehold: 'Over $640,600' },
 ]
 
 export default function TaxCalculatorPage() {
@@ -56,13 +56,15 @@ export default function TaxCalculatorPage() {
 
         {/* Tax bracket table */}
         <div className="mb-10">
-          <h2 className="text-2xl font-bold font-heading text-gray-900 mb-4">2026 Federal Tax Brackets (Single Filers)</h2>
+          <h2 className="text-2xl font-bold font-heading text-gray-900 mb-4">2026 Federal Tax Brackets by Filing Status</h2>
           <div className="overflow-x-auto rounded-xl border border-gray-200">
             <table className="w-full text-sm">
               <thead className="bg-primary text-white">
                 <tr>
                   <th className="text-left px-4 py-3">Tax Rate</th>
-                  <th className="text-left px-4 py-3">Taxable Income Range (Single)</th>
+                  <th className="text-left px-4 py-3">Single</th>
+                  <th className="text-left px-4 py-3">Married Filing Jointly</th>
+                  <th className="text-left px-4 py-3">Head of Household</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100">
@@ -70,6 +72,8 @@ export default function TaxCalculatorPage() {
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="px-4 py-3 font-semibold text-primary">{b.rate}</td>
                     <td className="px-4 py-3 text-gray-700">{b.single}</td>
+                    <td className="px-4 py-3 text-gray-700">{b.marriedJoint}</td>
+                    <td className="px-4 py-3 text-gray-700">{b.headOfHousehold}</td>
                   </tr>
                 ))}
               </tbody>
@@ -81,11 +85,12 @@ export default function TaxCalculatorPage() {
           <h2 className="text-2xl font-bold font-heading text-gray-900 mb-3">How Federal Tax Is Calculated</h2>
           <p className="mb-3">
             The US uses a progressive tax system — you only pay each rate on the income within that bracket.
-            For example, if you earn $60,000, you pay 10% on the first $11,600, 12% on income between $11,600–$47,150,
-            and 22% only on income above $47,150.
+            For example, a single filer earning $60,000 in 2026 first subtracts the $16,100 standard
+            deduction, leaving $43,900 of taxable income. They pay 10% on the first $12,400 and 12% on the
+            remaining $31,500 — the 22% rate only applies to taxable income above $50,400.
           </p>
           <p>
-            This calculator also includes FICA taxes: 6.2% Social Security (up to $168,600) and 1.45% Medicare on all wages.
+            This calculator also includes FICA taxes: 6.2% Social Security (on the first $184,500 of wages in 2026) and 1.45% Medicare on all wages. Brackets and standard deductions are the official IRS 2026 figures (Rev. Proc. 2025-32).
             State and local taxes vary by location and are not included here.
           </p>
         </div>

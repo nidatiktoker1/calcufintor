@@ -20,6 +20,7 @@ const CALCULATORS = [
   { label: 'Rent Affordability', href: '/calculators/rent-affordability' },
   { label: 'Hourly to Salary', href: '/calculators/hourly-to-salary' },
   { label: 'Savings Rate', href: '/calculators/savings-rate' },
+  { label: 'Dividend Calculator', href: '/calculators/dividend-calculator' },
 ]
 
 export default function Navigation() {

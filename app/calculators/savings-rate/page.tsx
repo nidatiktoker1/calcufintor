@@ -92,6 +92,9 @@ export default function SavingsRatePage() {
             Use this calculator alongside our{' '}
             <a href="/calculators/cost-of-living" className="text-primary hover:underline">Cost of Living Calculator</a>{' '}
             to find cities where your money goes further — a key lever for increasing your savings rate.
+            Investing those savings for income? Try the{' '}
+            <a href="/calculators/dividend-calculator" className="text-primary hover:underline">Dividend Calculator</a>{' '}
+            to see what your portfolio could pay you each year.
           </p>
         </div>
       </div>

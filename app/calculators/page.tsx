@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Financial Calculators USA 2026 | CALCUFINTOR',
-  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, and savings rate tools.',
+  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, savings rate, and dividend tools.',
   alternates: { canonical: 'https://calcufintor.com/calculators' },
   openGraph: { title: 'Financial Calculators USA 2026 | CALCUFINTOR', url: 'https://calcufintor.com/calculators' },
 }
@@ -58,6 +58,13 @@ const CALCULATORS = [
     href: '/calculators/savings-rate',
     icon: '📈',
     keywords: ['savings rate', 'FIRE', 'retirement'],
+  },
+  {
+    title: 'Dividend Calculator',
+    description: 'Calculate dividend income, yield, and DRIP growth. See monthly payouts and projected income over time.',
+    href: '/calculators/dividend-calculator',
+    icon: '💵',
+    keywords: ['dividend income', 'dividend yield', 'DRIP'],
   },
 ]
 

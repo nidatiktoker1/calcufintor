@@ -52,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/calculators/bitcoin-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/calculators/dave-ramsey-retirement-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/calculators/ohio-paycheck-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/calculators/crypto-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     // Static pages
     { url: `${BASE}/about`, lastModified: now, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${BASE}/privacy-policy`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },

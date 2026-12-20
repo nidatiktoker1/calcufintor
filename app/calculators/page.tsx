@@ -241,6 +241,13 @@ const CALCULATORS = [
     icon: '🌰',
     keywords: ['ohio paycheck', 'ohio tax', 'take home pay'],
   },
+  {
+    title: 'Crypto Calculator',
+    description: 'Crypto profit, loss, ROI, and break-even price for any coin.',
+    href: '/calculators/crypto-calculator',
+    icon: '🪙',
+    keywords: ['crypto profit', 'crypto roi', 'break even'],
+  },
 ]
 
 export default function CalculatorsPage() {

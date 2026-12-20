@@ -164,6 +164,13 @@ const CALCULATORS = [
     icon: '🥇',
     keywords: ['gold value', 'melt value', 'karat', 'scrap gold'],
   },
+  {
+    title: 'California Paycheck Calculator',
+    description: 'Calculate 2026 California take home pay after federal tax, CA state tax, SDI, and FICA.',
+    href: '/calculators/california-paycheck-calculator',
+    icon: '🌴',
+    keywords: ['california paycheck', 'ca take home pay', 'ca sdi'],
+  },
 ]
 
 export default function CalculatorsPage() {

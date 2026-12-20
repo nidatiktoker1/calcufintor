@@ -199,6 +199,13 @@ const CALCULATORS = [
     icon: '📈',
     keywords: ['stock profit', 'stock return', 'break even'],
   },
+  {
+    title: 'Income Calculator',
+    description: 'Add salary, side, rental, and other income to see total annual and monthly income.',
+    href: '/calculators/income-calculator',
+    icon: '💵',
+    keywords: ['total income', 'annual income', 'monthly income'],
+  },
 ]
 
 export default function CalculatorsPage() {

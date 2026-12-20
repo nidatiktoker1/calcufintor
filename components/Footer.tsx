@@ -29,6 +29,7 @@ const CALCULATORS = [
   { label: 'Lottery Calculator', href: '/calculators/lottery-calculator' },
   { label: 'Florida Paycheck Calculator', href: '/calculators/florida-paycheck-calculator' },
   { label: 'Stock Calculator', href: '/calculators/stock-calculator' },
+  { label: 'Income Calculator', href: '/calculators/income-calculator' },
 ]
 
 const COUNTRIES = [

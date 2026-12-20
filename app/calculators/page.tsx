@@ -276,6 +276,13 @@ const CALCULATORS = [
     icon: '💼',
     keywords: ['annual salary', 'salary conversion', 'yearly pay'],
   },
+  {
+    title: 'XRP Calculator',
+    description: 'Convert XRP to USD and USD to XRP at any price.',
+    href: '/calculators/xrp-calculator',
+    icon: '✖️',
+    keywords: ['xrp to usd', 'xrp converter', 'ripple'],
+  },
 ]
 
 export default function CalculatorsPage() {

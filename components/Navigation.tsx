@@ -25,6 +25,7 @@ const CALCULATORS = [
   { label: 'ROI Calculator', href: '/calculators/roi-calculator' },
   { label: 'Cap Rate Calculator', href: '/calculators/cap-rate-calculator' },
   { label: 'Credit Card Payoff Calculator', href: '/calculators/credit-card-payoff-calculator' },
+  { label: 'Boat Loan Calculator', href: '/calculators/boat-loan-calculator' },
 ]
 
 export default function Navigation() {

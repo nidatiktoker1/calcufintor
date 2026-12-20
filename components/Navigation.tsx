@@ -32,6 +32,7 @@ const CALCULATORS = [
   { label: 'Take Home Pay Calculator', href: '/calculators/take-home-pay-calculator' },
   { label: 'Texas Paycheck Calculator', href: '/calculators/texas-paycheck-calculator' },
   { label: 'Gas Calculator', href: '/calculators/gas-calculator' },
+  { label: 'Annual Income Calculator', href: '/calculators/annual-income-calculator' },
 ]
 
 export default function Navigation() {

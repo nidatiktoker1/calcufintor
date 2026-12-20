@@ -143,6 +143,13 @@ const CALCULATORS = [
     icon: '⛽',
     keywords: ['gas cost', 'trip cost', 'fuel cost', 'MPG'],
   },
+  {
+    title: 'Annual Income Calculator',
+    description: 'Convert hourly wage to annual income with monthly, biweekly, weekly, and daily gross pay.',
+    href: '/calculators/annual-income-calculator',
+    icon: '💵',
+    keywords: ['annual income', 'hourly to annual', 'yearly pay'],
+  },
 ]
 
 export default function CalculatorsPage() {

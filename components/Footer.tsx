@@ -25,6 +25,7 @@ const CALCULATORS = [
   { label: 'Discount Calculator', href: '/calculators/discount-calculator' },
   { label: 'Gold Calculator', href: '/calculators/gold-calculator' },
   { label: 'California Paycheck Calculator', href: '/calculators/california-paycheck-calculator' },
+  { label: '2023 Tax Calculator', href: '/calculators/2023-tax-calculator' },
 ]
 
 const COUNTRIES = [

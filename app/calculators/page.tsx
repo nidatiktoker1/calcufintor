@@ -171,6 +171,13 @@ const CALCULATORS = [
     icon: '🌴',
     keywords: ['california paycheck', 'ca take home pay', 'ca sdi'],
   },
+  {
+    title: '2023 Tax Calculator',
+    description: 'Calculate 2023 federal income tax with 2023 brackets and standard deduction.',
+    href: '/calculators/2023-tax-calculator',
+    icon: '🗓️',
+    keywords: ['2023 tax', '2023 brackets', 'late return'],
+  },
 ]
 
 export default function CalculatorsPage() {

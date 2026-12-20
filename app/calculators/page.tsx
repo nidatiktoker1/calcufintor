@@ -108,6 +108,13 @@ const CALCULATORS = [
     icon: '📈',
     keywords: ['APY', 'annual percentage yield', 'compound interest', 'savings'],
   },
+  {
+    title: 'TVM Calculator',
+    description: 'Time value of money: grow a starting amount plus monthly contributions and see future value, growth, and doubling time.',
+    href: '/calculators/tvm-calculator',
+    icon: '⏳',
+    keywords: ['TVM', 'time value of money', 'future value', 'present value'],
+  },
 ]
 
 export default function CalculatorsPage() {

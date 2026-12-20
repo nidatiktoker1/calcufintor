@@ -16,6 +16,7 @@ const CALCULATORS = [
   { label: 'Credit Card Payoff Calculator', href: '/calculators/credit-card-payoff-calculator' },
   { label: 'Boat Loan Calculator', href: '/calculators/boat-loan-calculator' },
   { label: 'APY Calculator', href: '/calculators/apy-calculator' },
+  { label: 'TVM Calculator', href: '/calculators/tvm-calculator' },
 ]
 
 const COUNTRIES = [

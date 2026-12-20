@@ -35,6 +35,7 @@ const CALCULATORS = [
   { label: 'Annual Income Calculator', href: '/calculators/annual-income-calculator' },
   { label: 'Discount Calculator', href: '/calculators/discount-calculator' },
   { label: 'Gold Calculator', href: '/calculators/gold-calculator' },
+  { label: 'California Paycheck Calculator', href: '/calculators/california-paycheck-calculator' },
 ]
 
 export default function Navigation() {

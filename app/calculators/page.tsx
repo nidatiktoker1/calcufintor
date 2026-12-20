@@ -269,6 +269,13 @@ const CALCULATORS = [
     icon: '⏰',
     keywords: ['hourly paycheck', 'overtime pay', 'weekly pay'],
   },
+  {
+    title: 'Annual Salary Calculator',
+    description: 'Convert any pay schedule into annual salary.',
+    href: '/calculators/annual-salary-calculator',
+    icon: '💼',
+    keywords: ['annual salary', 'salary conversion', 'yearly pay'],
+  },
 ]
 
 export default function CalculatorsPage() {

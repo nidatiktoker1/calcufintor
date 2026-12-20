@@ -70,7 +70,7 @@ export default function HomePage() {
         </div>
         <div className="text-center mt-6">
           <Link href="/calculators" className="text-primary font-medium hover:underline text-sm">
-            View all 37 calculators →
+            View all 38 calculators →
           </Link>
         </div>
       </section>

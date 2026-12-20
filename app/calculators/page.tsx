@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Financial Calculators USA 2026 | CALCUFINTOR',
-  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, savings rate, dividend, and capital gains tax tools.',
+  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, savings rate, dividend, capital gains tax, and ROI tools.',
   alternates: { canonical: 'https://calcufintor.com/calculators' },
   openGraph: { title: 'Financial Calculators USA 2026 | CALCUFINTOR', url: 'https://calcufintor.com/calculators' },
 }
@@ -72,6 +72,13 @@ const CALCULATORS = [
     href: '/calculators/capital-gains-tax-calculator',
     icon: '📉',
     keywords: ['capital gains', 'long-term gains', 'NIIT'],
+  },
+  {
+    title: 'ROI Calculator',
+    description: 'Calculate return on investment, net profit, money multiple, and annualized ROI including costs and fees.',
+    href: '/calculators/roi-calculator',
+    icon: '🎯',
+    keywords: ['return on investment', 'annualized ROI', 'net profit'],
   },
 ]
 

@@ -28,6 +28,7 @@ const CALCULATORS = [
   { label: 'Boat Loan Calculator', href: '/calculators/boat-loan-calculator' },
   { label: 'APY Calculator', href: '/calculators/apy-calculator' },
   { label: 'TVM Calculator', href: '/calculators/tvm-calculator' },
+  { label: 'Debt-to-Income Calculator', href: '/calculators/debt-to-income-calculator' },
 ]
 
 export default function Navigation() {

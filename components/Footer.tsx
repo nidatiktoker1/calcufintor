@@ -23,6 +23,7 @@ const CALCULATORS = [
   { label: 'Gas Calculator', href: '/calculators/gas-calculator' },
   { label: 'Annual Income Calculator', href: '/calculators/annual-income-calculator' },
   { label: 'Discount Calculator', href: '/calculators/discount-calculator' },
+  { label: 'Gold Calculator', href: '/calculators/gold-calculator' },
 ]
 
 const COUNTRIES = [

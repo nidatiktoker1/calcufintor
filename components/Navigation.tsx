@@ -48,6 +48,7 @@ const CALCULATORS = [
   { label: 'Ohio Paycheck Calculator', href: '/calculators/ohio-paycheck-calculator' },
   { label: 'Crypto Calculator', href: '/calculators/crypto-calculator' },
   { label: 'Savings Bond Calculator', href: '/calculators/savings-bond-calculator' },
+  { label: 'Lottery Tax Calculator', href: '/calculators/lottery-tax-calculator' },
 ]
 
 export default function Navigation() {

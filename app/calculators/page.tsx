@@ -255,6 +255,13 @@ const CALCULATORS = [
     icon: '🏦',
     keywords: ['i bond', 'ee bond', 'treasurydirect'],
   },
+  {
+    title: 'Lottery Tax Calculator',
+    description: 'Federal and state tax on lottery winnings at 2026 brackets.',
+    href: '/calculators/lottery-tax-calculator',
+    icon: '🎟️',
+    keywords: ['lottery tax', 'winnings tax', '24% withholding'],
+  },
 ]
 
 export default function CalculatorsPage() {

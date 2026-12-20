@@ -43,6 +43,7 @@ const CALCULATORS = [
   { label: 'Income Calculator', href: '/calculators/income-calculator' },
   { label: 'eBay Fee Calculator', href: '/calculators/ebay-fee-calculator' },
   { label: 'CPM Calculator', href: '/calculators/cpm-calculator' },
+  { label: 'Bitcoin Calculator', href: '/calculators/bitcoin-calculator' },
 ]
 
 export default function Navigation() {

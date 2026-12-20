@@ -122,6 +122,13 @@ const CALCULATORS = [
     icon: '⚖️',
     keywords: ['debt to income', 'DTI ratio', '28/36 rule', 'mortgage'],
   },
+  {
+    title: 'Take Home Pay Calculator',
+    description: 'Calculate 2026 take home pay and net pay per month, biweekly, and weekly after federal tax, FICA, and state tax.',
+    href: '/calculators/take-home-pay-calculator',
+    icon: '🧾',
+    keywords: ['take home pay', 'net pay', 'paycheck', 'after tax'],
+  },
 ]
 
 export default function CalculatorsPage() {

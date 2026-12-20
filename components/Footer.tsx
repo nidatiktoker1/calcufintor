@@ -18,6 +18,7 @@ const CALCULATORS = [
   { label: 'APY Calculator', href: '/calculators/apy-calculator' },
   { label: 'TVM Calculator', href: '/calculators/tvm-calculator' },
   { label: 'Debt-to-Income Calculator', href: '/calculators/debt-to-income-calculator' },
+  { label: 'Take Home Pay Calculator', href: '/calculators/take-home-pay-calculator' },
 ]
 
 const COUNTRIES = [

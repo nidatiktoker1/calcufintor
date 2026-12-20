@@ -42,6 +42,7 @@ const CALCULATORS = [
   { label: 'Stock Calculator', href: '/calculators/stock-calculator' },
   { label: 'Income Calculator', href: '/calculators/income-calculator' },
   { label: 'eBay Fee Calculator', href: '/calculators/ebay-fee-calculator' },
+  { label: 'CPM Calculator', href: '/calculators/cpm-calculator' },
 ]
 
 export default function Navigation() {

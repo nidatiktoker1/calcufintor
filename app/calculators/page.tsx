@@ -213,6 +213,13 @@ const CALCULATORS = [
     icon: '🛒',
     keywords: ['ebay fees', 'final value fee', 'ebay profit'],
   },
+  {
+    title: 'CPM Calculator',
+    description: 'Calculate cost per 1,000 impressions from campaign cost and impressions.',
+    href: '/calculators/cpm-calculator',
+    icon: '📣',
+    keywords: ['cpm', 'cost per mille', 'ad impressions'],
+  },
 ]
 
 export default function CalculatorsPage() {

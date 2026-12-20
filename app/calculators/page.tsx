@@ -157,6 +157,13 @@ const CALCULATORS = [
     icon: '🏷️',
     keywords: ['discount', 'percent off', 'sale price', 'you save'],
   },
+  {
+    title: 'Gold Calculator',
+    description: 'Calculate gold melt value by weight, karat purity, and spot price before you sell.',
+    href: '/calculators/gold-calculator',
+    icon: '🥇',
+    keywords: ['gold value', 'melt value', 'karat', 'scrap gold'],
+  },
 ]
 
 export default function CalculatorsPage() {

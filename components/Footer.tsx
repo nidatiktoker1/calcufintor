@@ -19,6 +19,7 @@ const CALCULATORS = [
   { label: 'TVM Calculator', href: '/calculators/tvm-calculator' },
   { label: 'Debt-to-Income Calculator', href: '/calculators/debt-to-income-calculator' },
   { label: 'Take Home Pay Calculator', href: '/calculators/take-home-pay-calculator' },
+  { label: 'Texas Paycheck Calculator', href: '/calculators/texas-paycheck-calculator' },
 ]
 
 const COUNTRIES = [

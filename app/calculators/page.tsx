@@ -227,6 +227,13 @@ const CALCULATORS = [
     icon: '₿',
     keywords: ['bitcoin', 'btc to usd', 'satoshi'],
   },
+  {
+    title: 'Dave Ramsey Retirement Calculator',
+    description: 'Project your nest egg investing 15% of income in growth stock mutual funds.',
+    href: '/calculators/dave-ramsey-retirement-calculator',
+    icon: '🌴',
+    keywords: ['ramsey retirement', 'baby step 4', 'nest egg'],
+  },
 ]
 
 export default function CalculatorsPage() {

@@ -33,6 +33,7 @@ const CALCULATORS = [
   { label: 'eBay Fee Calculator', href: '/calculators/ebay-fee-calculator' },
   { label: 'CPM Calculator', href: '/calculators/cpm-calculator' },
   { label: 'Bitcoin Calculator', href: '/calculators/bitcoin-calculator' },
+  { label: 'Dave Ramsey Retirement Calculator', href: '/calculators/dave-ramsey-retirement-calculator' },
 ]
 
 const COUNTRIES = [

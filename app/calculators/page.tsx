@@ -206,6 +206,13 @@ const CALCULATORS = [
     icon: '💵',
     keywords: ['total income', 'annual income', 'monthly income'],
   },
+  {
+    title: 'eBay Fee Calculator',
+    description: 'Calculate eBay final value fees, payout, and profit by category at 2026 rates.',
+    href: '/calculators/ebay-fee-calculator',
+    icon: '🛒',
+    keywords: ['ebay fees', 'final value fee', 'ebay profit'],
+  },
 ]
 
 export default function CalculatorsPage() {

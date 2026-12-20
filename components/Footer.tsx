@@ -30,6 +30,7 @@ const CALCULATORS = [
   { label: 'Florida Paycheck Calculator', href: '/calculators/florida-paycheck-calculator' },
   { label: 'Stock Calculator', href: '/calculators/stock-calculator' },
   { label: 'Income Calculator', href: '/calculators/income-calculator' },
+  { label: 'eBay Fee Calculator', href: '/calculators/ebay-fee-calculator' },
 ]
 
 const COUNTRIES = [

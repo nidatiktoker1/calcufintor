@@ -115,6 +115,13 @@ const CALCULATORS = [
     icon: '⏳',
     keywords: ['TVM', 'time value of money', 'future value', 'present value'],
   },
+  {
+    title: 'Debt-to-Income Ratio Calculator',
+    description: 'Calculate front-end and back-end DTI, compare with the 28/36 rule and lender limits, and see your guideline maximums.',
+    href: '/calculators/debt-to-income-calculator',
+    icon: '⚖️',
+    keywords: ['debt to income', 'DTI ratio', '28/36 rule', 'mortgage'],
+  },
 ]
 
 export default function CalculatorsPage() {

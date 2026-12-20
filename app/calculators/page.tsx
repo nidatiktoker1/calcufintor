@@ -185,6 +185,13 @@ const CALCULATORS = [
     icon: '🎟️',
     keywords: ['lottery payout', 'lump sum', 'jackpot after tax'],
   },
+  {
+    title: 'Florida Paycheck Calculator',
+    description: 'Calculate 2026 Florida take home pay. No state income tax, only federal tax and FICA.',
+    href: '/calculators/florida-paycheck-calculator',
+    icon: '☀️',
+    keywords: ['florida paycheck', 'fl take home pay', 'no state tax'],
+  },
 ]
 
 export default function CalculatorsPage() {

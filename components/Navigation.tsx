@@ -38,6 +38,7 @@ const CALCULATORS = [
   { label: 'California Paycheck Calculator', href: '/calculators/california-paycheck-calculator' },
   { label: '2023 Tax Calculator', href: '/calculators/2023-tax-calculator' },
   { label: 'Lottery Calculator', href: '/calculators/lottery-calculator' },
+  { label: 'Florida Paycheck Calculator', href: '/calculators/florida-paycheck-calculator' },
 ]
 
 export default function Navigation() {

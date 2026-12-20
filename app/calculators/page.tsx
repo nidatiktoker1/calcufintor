@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb'
 
 export const metadata: Metadata = {
   title: 'Financial Calculators USA 2026 | CALCUFINTOR',
-  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, savings rate, and dividend tools.',
+  description: 'Free USA financial calculators: living wage, cost of living, salary comparison, tax, rent affordability, hourly to salary, savings rate, dividend, and capital gains tax tools.',
   alternates: { canonical: 'https://calcufintor.com/calculators' },
   openGraph: { title: 'Financial Calculators USA 2026 | CALCUFINTOR', url: 'https://calcufintor.com/calculators' },
 }
@@ -65,6 +65,13 @@ const CALCULATORS = [
     href: '/calculators/dividend-calculator',
     icon: '💵',
     keywords: ['dividend income', 'dividend yield', 'DRIP'],
+  },
+  {
+    title: 'Capital Gains Tax Calculator',
+    description: 'Estimate 2026 federal capital gains tax at 0%, 15%, or 20% long-term rates, plus short-term tax and NIIT.',
+    href: '/calculators/capital-gains-tax-calculator',
+    icon: '📉',
+    keywords: ['capital gains', 'long-term gains', 'NIIT'],
   },
 ]
 

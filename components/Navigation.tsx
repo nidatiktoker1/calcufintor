@@ -21,6 +21,7 @@ const CALCULATORS = [
   { label: 'Hourly to Salary', href: '/calculators/hourly-to-salary' },
   { label: 'Savings Rate', href: '/calculators/savings-rate' },
   { label: 'Dividend Calculator', href: '/calculators/dividend-calculator' },
+  { label: 'Capital Gains Tax', href: '/calculators/capital-gains-tax-calculator' },
 ]
 
 export default function Navigation() {

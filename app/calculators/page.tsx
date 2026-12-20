@@ -178,6 +178,13 @@ const CALCULATORS = [
     icon: '🗓️',
     keywords: ['2023 tax', '2023 brackets', 'late return'],
   },
+  {
+    title: 'Lottery Calculator',
+    description: 'Compare lottery lump sum vs annuity payout after federal and state tax.',
+    href: '/calculators/lottery-calculator',
+    icon: '🎟️',
+    keywords: ['lottery payout', 'lump sum', 'jackpot after tax'],
+  },
 ]
 
 export default function CalculatorsPage() {

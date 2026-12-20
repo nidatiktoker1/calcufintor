@@ -150,6 +150,13 @@ const CALCULATORS = [
     icon: '💵',
     keywords: ['annual income', 'hourly to annual', 'yearly pay'],
   },
+  {
+    title: 'Discount Calculator',
+    description: 'Calculate percent off any price: sale price, amount saved, and final price with sales tax.',
+    href: '/calculators/discount-calculator',
+    icon: '🏷️',
+    keywords: ['discount', 'percent off', 'sale price', 'you save'],
+  },
 ]
 
 export default function CalculatorsPage() {

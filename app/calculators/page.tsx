@@ -234,6 +234,13 @@ const CALCULATORS = [
     icon: '🌴',
     keywords: ['ramsey retirement', 'baby step 4', 'nest egg'],
   },
+  {
+    title: 'Ohio Paycheck Calculator',
+    description: 'Ohio take home pay with the 2026 flat 2.75% state tax.',
+    href: '/calculators/ohio-paycheck-calculator',
+    icon: '🌰',
+    keywords: ['ohio paycheck', 'ohio tax', 'take home pay'],
+  },
 ]
 
 export default function CalculatorsPage() {

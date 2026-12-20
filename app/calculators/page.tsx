@@ -94,6 +94,13 @@ const CALCULATORS = [
     icon: '💳',
     keywords: ['credit card payoff', 'debt payoff', 'APR', 'minimum payment'],
   },
+  {
+    title: 'Boat Loan Calculator',
+    description: 'Calculate your monthly boat loan payment, total interest, and all-in cost from price, down payment, APR, and term.',
+    href: '/calculators/boat-loan-calculator',
+    icon: '⛵',
+    keywords: ['boat loan', 'boat payment', 'marine loan', 'boat financing'],
+  },
 ]
 
 export default function CalculatorsPage() {

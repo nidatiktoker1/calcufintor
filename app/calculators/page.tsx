@@ -80,6 +80,13 @@ const CALCULATORS = [
     icon: '🎯',
     keywords: ['return on investment', 'annualized ROI', 'net profit'],
   },
+  {
+    title: 'Cap Rate Calculator',
+    description: 'Calculate the capitalization rate, NOI, and gross rental yield of a rental property from price, rent, vacancy, and expenses.',
+    href: '/calculators/cap-rate-calculator',
+    icon: '🏠',
+    keywords: ['cap rate', 'capitalization rate', 'NOI', 'rental property'],
+  },
 ]
 
 export default function CalculatorsPage() {

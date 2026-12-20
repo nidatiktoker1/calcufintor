@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/calculators/tvm-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/calculators/debt-to-income-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/calculators/take-home-pay-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/calculators/texas-paycheck-calculator`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     // Static pages
     { url: `${BASE}/about`, lastModified: now, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${BASE}/privacy-policy`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },

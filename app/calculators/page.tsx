@@ -129,6 +129,13 @@ const CALCULATORS = [
     icon: '🧾',
     keywords: ['take home pay', 'net pay', 'paycheck', 'after tax'],
   },
+  {
+    title: 'Texas Paycheck Calculator',
+    description: 'Calculate your 2026 Texas paycheck and take home pay. No state income tax, only federal tax and FICA.',
+    href: '/calculators/texas-paycheck-calculator',
+    icon: '⭐',
+    keywords: ['texas paycheck', 'texas take home pay', 'no state tax'],
+  },
 ]
 
 export default function CalculatorsPage() {

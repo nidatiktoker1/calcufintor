@@ -26,6 +26,7 @@ const CALCULATORS = [
   { label: 'Cap Rate Calculator', href: '/calculators/cap-rate-calculator' },
   { label: 'Credit Card Payoff Calculator', href: '/calculators/credit-card-payoff-calculator' },
   { label: 'Boat Loan Calculator', href: '/calculators/boat-loan-calculator' },
+  { label: 'APY Calculator', href: '/calculators/apy-calculator' },
 ]
 
 export default function Navigation() {

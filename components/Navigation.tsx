@@ -52,6 +52,7 @@ const CALCULATORS = [
   { label: 'Hourly Paycheck Calculator', href: '/calculators/hourly-paycheck-calculator' },
   { label: 'Annual Salary Calculator', href: '/calculators/annual-salary-calculator' },
   { label: 'XRP Calculator', href: '/calculators/xrp-calculator' },
+  { label: 'VA Disability Calculator', href: '/calculators/va-disability-calculator' },
 ]
 
 export default function Navigation() {

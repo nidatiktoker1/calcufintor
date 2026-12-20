@@ -101,6 +101,13 @@ const CALCULATORS = [
     icon: '⛵',
     keywords: ['boat loan', 'boat payment', 'marine loan', 'boat financing'],
   },
+  {
+    title: 'APY Calculator',
+    description: 'Convert any interest rate and compounding frequency into APY, with interest earned and ending balance on your deposit.',
+    href: '/calculators/apy-calculator',
+    icon: '📈',
+    keywords: ['APY', 'annual percentage yield', 'compound interest', 'savings'],
+  },
 ]
 
 export default function CalculatorsPage() {

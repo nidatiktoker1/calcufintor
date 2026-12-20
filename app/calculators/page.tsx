@@ -136,6 +136,13 @@ const CALCULATORS = [
     icon: '⭐',
     keywords: ['texas paycheck', 'texas take home pay', 'no state tax'],
   },
+  {
+    title: 'Gas Calculator',
+    description: 'Calculate trip gas cost from distance, MPG, and gas price, with gallons needed and cost per mile.',
+    href: '/calculators/gas-calculator',
+    icon: '⛽',
+    keywords: ['gas cost', 'trip cost', 'fuel cost', 'MPG'],
+  },
 ]
 
 export default function CalculatorsPage() {

@@ -220,6 +220,13 @@ const CALCULATORS = [
     icon: '📣',
     keywords: ['cpm', 'cost per mille', 'ad impressions'],
   },
+  {
+    title: 'Bitcoin Calculator',
+    description: 'Convert BTC to USD and USD to BTC at any price, with satoshis included.',
+    href: '/calculators/bitcoin-calculator',
+    icon: '₿',
+    keywords: ['bitcoin', 'btc to usd', 'satoshi'],
+  },
 ]
 
 export default function CalculatorsPage() {

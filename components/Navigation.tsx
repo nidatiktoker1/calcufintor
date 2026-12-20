@@ -51,6 +51,7 @@ const CALCULATORS = [
   { label: 'Lottery Tax Calculator', href: '/calculators/lottery-tax-calculator' },
   { label: 'Hourly Paycheck Calculator', href: '/calculators/hourly-paycheck-calculator' },
   { label: 'Annual Salary Calculator', href: '/calculators/annual-salary-calculator' },
+  { label: 'XRP Calculator', href: '/calculators/xrp-calculator' },
 ]
 
 export default function Navigation() {

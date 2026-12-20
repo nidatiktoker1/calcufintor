@@ -192,6 +192,13 @@ const CALCULATORS = [
     icon: '☀️',
     keywords: ['florida paycheck', 'fl take home pay', 'no state tax'],
   },
+  {
+    title: 'Stock Calculator',
+    description: 'Calculate stock profit, return percentage, and break-even price including commissions.',
+    href: '/calculators/stock-calculator',
+    icon: '📈',
+    keywords: ['stock profit', 'stock return', 'break even'],
+  },
 ]
 
 export default function CalculatorsPage() {

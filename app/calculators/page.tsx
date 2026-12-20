@@ -262,6 +262,13 @@ const CALCULATORS = [
     icon: '🎟️',
     keywords: ['lottery tax', 'winnings tax', '24% withholding'],
   },
+  {
+    title: 'Hourly Paycheck Calculator',
+    description: 'Weekly and annual pay from hourly wage with overtime.',
+    href: '/calculators/hourly-paycheck-calculator',
+    icon: '⏰',
+    keywords: ['hourly paycheck', 'overtime pay', 'weekly pay'],
+  },
 ]
 
 export default function CalculatorsPage() {

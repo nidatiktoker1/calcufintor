@@ -87,6 +87,13 @@ const CALCULATORS = [
     icon: '🏠',
     keywords: ['cap rate', 'capitalization rate', 'NOI', 'rental property'],
   },
+  {
+    title: 'Credit Card Payoff Calculator',
+    description: 'See how long it takes to pay off a credit card balance at your APR and monthly payment, plus total interest.',
+    href: '/calculators/credit-card-payoff-calculator',
+    icon: '💳',
+    keywords: ['credit card payoff', 'debt payoff', 'APR', 'minimum payment'],
+  },
 ]
 
 export default function CalculatorsPage() {

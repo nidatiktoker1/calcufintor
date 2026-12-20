@@ -45,6 +45,7 @@ const CALCULATORS = [
   { label: 'CPM Calculator', href: '/calculators/cpm-calculator' },
   { label: 'Bitcoin Calculator', href: '/calculators/bitcoin-calculator' },
   { label: 'Dave Ramsey Retirement Calculator', href: '/calculators/dave-ramsey-retirement-calculator' },
+  { label: 'Ohio Paycheck Calculator', href: '/calculators/ohio-paycheck-calculator' },
 ]
 
 export default function Navigation() {

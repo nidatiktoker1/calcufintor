@@ -24,6 +24,7 @@ const CALCULATORS = [
   { label: 'Capital Gains Tax', href: '/calculators/capital-gains-tax-calculator' },
   { label: 'ROI Calculator', href: '/calculators/roi-calculator' },
   { label: 'Cap Rate Calculator', href: '/calculators/cap-rate-calculator' },
+  { label: 'Credit Card Payoff Calculator', href: '/calculators/credit-card-payoff-calculator' },
 ]
 
 export default function Navigation() {

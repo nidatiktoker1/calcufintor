@@ -283,6 +283,13 @@ const CALCULATORS = [
     icon: '✖️',
     keywords: ['xrp to usd', 'xrp converter', 'ripple'],
   },
+  {
+    title: 'VA Disability Calculator',
+    description: 'Monthly VA disability pay by rating and dependents, 2027 rates.',
+    href: '/calculators/va-disability-calculator',
+    icon: '🎖️',
+    keywords: ['va disability', 'va rating', 'veteran pay'],
+  },
 ]
 
 export default function CalculatorsPage() {

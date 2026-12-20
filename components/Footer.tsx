@@ -36,6 +36,7 @@ const CALCULATORS = [
   { label: 'Dave Ramsey Retirement Calculator', href: '/calculators/dave-ramsey-retirement-calculator' },
   { label: 'Ohio Paycheck Calculator', href: '/calculators/ohio-paycheck-calculator' },
   { label: 'Crypto Calculator', href: '/calculators/crypto-calculator' },
+  { label: 'Savings Bond Calculator', href: '/calculators/savings-bond-calculator' },
 ]
 
 const COUNTRIES = [

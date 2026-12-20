@@ -248,6 +248,13 @@ const CALCULATORS = [
     icon: '🪙',
     keywords: ['crypto profit', 'crypto roi', 'break even'],
   },
+  {
+    title: 'Savings Bond Calculator',
+    description: 'Series I and EE bond value at current TreasuryDirect rates.',
+    href: '/calculators/savings-bond-calculator',
+    icon: '🏦',
+    keywords: ['i bond', 'ee bond', 'treasurydirect'],
+  },
 ]
 
 export default function CalculatorsPage() {
